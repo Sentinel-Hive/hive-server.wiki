@@ -1,1 +1,1 @@
-Welcome to the sentinel-server wiki!
+Welcome to the SentinelHive CLI wiki!
