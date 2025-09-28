@@ -11,7 +11,7 @@ You can also specify some flags and if at any point, you are confused, the `--he
 As of the writing of this documentation, the CLI is capable of performing CRUD operations on a custom server and database.
 
 ## The Server
-The SentinelHive Server uses FastAPI and Uvicorn to create and serve data. In addition to this, a YAML file is used to define the port, host, and database URL, which is used by the server. For more information about defining your own configuration, [Configurations/Server](Click Here)
+The SentinelHive Server uses FastAPI and Uvicorn to create and serve data. In addition to this, a YAML file is used to define the port, host, and database URL, which is used by the server. For more information about defining your own configuration, [Server](Click Here)
 
 Currently, you can start, stop, and change the configuration file for your server.
 
