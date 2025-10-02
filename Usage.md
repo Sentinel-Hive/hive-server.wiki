@@ -13,7 +13,8 @@ As of the writing of this documentation, the CLI is capable of performing CRUD o
 ## The Server
 The SentinelHive Server uses FastAPI and Uvicorn to create and serve data. In addition to this, a YAML file is used to define the API port(s), host, and database URL, which is used by the server. For more information about defining your own configuration, checkout the `Server` section!
 
-Currently, you can either use the default configuration, or pass in your own! If the configuration file is impropperly created, default values are built in, but you will be notified of thier usage.
+Currently, you can either use the default configuration, or pass in your own! If the configuration file is impropperly created, default values are built in.
 
+**Visit `Server` for more technical documentation!**
 
 ## Database
