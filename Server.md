@@ -15,8 +15,8 @@ svh server start
 ```
 However, if you want to run only one of the two services, use:
 ```bash
-# svh server start-<service name>
-svh server start-client
+# svh server start -s <service name>
+svh server start -s client
 ```
 
 ### Server Stop
@@ -26,8 +26,8 @@ svh server stop
 ```
 But, if you would like to stop a specific service, use:
 ```bash
-# svh server stop-<service name>
-svh server stop-client
+# svh server stop -s <service name>
+svh server stop -s client
 ```
 
 ### Server List
@@ -55,17 +55,20 @@ server:
   db_port: 8001
 ```
 
+### Configuration Commands
+You can currently either *show* or *edit* your `config.yml` using:
+```bash
+svh server config edit # to edit
+
+# or
+
+svh server config show # to display it
+```
+This action edits the built in default configuration file, WITH NO BACKUPS. So it is recommended to either pass in your own config with the `-c` flag in the startup command, OR, make a note of your previous configuration file before making any changes.
+
 ---
 
-## src/svh/commands/server/*
-This directory is what contains the specific CRUD functionality for the server. Here we have:
+## Directories and Contents
+Here, the directory specifically referenced is the `~/src/commands/server` directory and all of its contents. Below is a bulletted list of all the files within this directory and a brief overview of their contents.
 
-- `main.py`: Specifies the commands to run, defines the message in *--help*, and calls the CRUD logic for the server.
-
-- `crud.py`: Specifies the logic for the server services, including the creation, reading, updating, and deleteing.
-
-- `helper.py`: Specified helper functions for the other files. These are primarily used in the *crud.py* file.
-
-- `config.yml`: Default configuration file, which is used to define server and service configuration.
-
-Outside of actual files, this directory also contains two folders: `client_api` and `db_api`. These directories each contain a *main.py* file which defines the endpoints which are accessible to each service.
+- **main.py**: This file is where we define all the subcommands for the API Server CRUD operations!
