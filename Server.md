@@ -66,6 +66,18 @@ svh server config show # to display it
 ```
 This action edits the built in default configuration file, WITH NO BACKUPS. So it is recommended to either pass in your own config with the `-c` flag in the startup command, OR, make a note of your previous configuration file before making any changes.
 
+### Custom Configurations
+After you have made your own configuration file, you can pass it into the server with:
+```bash
+svh server start -c ~/<PATH_TO_CONFIG>
+```
+
+This does NOT override the default, so make sure that you pass this in at each start of the server. If any part of your configuration is not correctly defined, don't stress, it will fall back to the default(s):
+
+- host: `0.0.0.0`
+- client_port: `5167`
+- db_port: `5169`
+
 ---
 
 ## Directories and Contents
