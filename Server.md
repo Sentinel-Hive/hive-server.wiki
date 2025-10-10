@@ -3,6 +3,10 @@ Welcome to the SentinelHive Server page! Here, we will talk about the `server` c
 
 This component is used to manage API services/servers on a system given a (`.yml`) configuration file. Here, we perform CRUD operations on the system which lead to the creation of two separate processes, "client" and "db". After these processes are created, their corresponding endpoints are created and accessible from the server and a specific port.
 
+**Available Services:**
+- client
+- db
+
 ---
 
 ## Start, Stop, and List
