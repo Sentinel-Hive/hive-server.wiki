@@ -122,4 +122,4 @@ svh db dev-admin --user [TEXT, default:admin] --pass [TEXT, default:admin]
 
 ***
 
-Other database-related commands can be found in the [server](https://github.com/Sentinel-Hive/hive-server/wiki/Server) documentation.
+Other database-related commands can be found in the [server](https://github.com/Sentinel-Hive/hive-server/wiki/Server#authentication-and-database-commands) documentation.
