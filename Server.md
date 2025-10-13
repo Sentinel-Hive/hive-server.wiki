@@ -117,6 +117,7 @@ The users commands are admin-only utilities. These include creating a new user, 
 
 #### Create:
 This command creates ONE user.
+
 **Flags:**
 * --admin : If used, indicates that the new user should be an admin.
 * --base-url [TEXT] : URL of the Client API
@@ -127,6 +128,7 @@ svh server users create [--admin]
 
 #### Seed:
 This command creates several admins or users.
+
 **Flags:**
 * --admins [INTEGER] : number of admins (default : 1)
 * --users [INTEGER] : number of users (default : 5)
@@ -138,6 +140,7 @@ svh server users seed                         # would create one admin user and 
 
 #### Insert:
 This command allows for inserting custom data, or allowing for migration of existing data to a new database.
+
 **Flags:**
 * --values [TEXT] : REQUIRED; JSON object of column values
 * --base-url [TEXT] : URL of the Client API
