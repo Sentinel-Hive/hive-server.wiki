@@ -31,7 +31,7 @@ The default schema is automatically created when the database service starts for
 ## Utilities and Commands
 All commands are accessed using:
 ```bash
-svh db <COMMAND> [OPTIONS]
+svh db <COMMAND> [FLAGS]
 ```
 All database commands and options can be viewed at any time with:
 ```bash
@@ -42,7 +42,7 @@ svh db -h #(-h may be replaced with --help, --h, or -help)
 
 The default template is used to create a new database.
 
-**Options:**
+**Flags:**
 * --force : May be used to overwrite an existing database file.
 * --seed-admins [INTEGER] : Number of admins to create on first initialization
 * --seed-users [INTEGER] : Number of users to create on first initialization
@@ -91,23 +91,23 @@ svh db schema <table>
 ### **Show:**
 This command will print up to N rows from a table.
 
-**Options:**
+**Flag:**
 * --limit [INTEGER] : OPTIONAL; number of rows to show (defaults to 10).
 
 ```bash
 svh db show <table> --limit [INTEGER]
 ```
 ### **SQL:**
-This command allows for read-only SQL queries (SELECT/CTE). Write commands are allowed with the --write option.
+This command allows for read-only SQL queries (SELECT/CTE). Write commands are allowed with the --write flag.
 
 ```bash
 svh db sql [OPTIONS] <query>
 ```
 
 ### **Clear Tokens:**
-This command revokes all active user authentication tokens (sets revoked_at=now). The --hard option can be used to DELETE rows.
+This command revokes all active user authentication tokens (sets revoked_at=now). The --hard flag can be used to DELETE rows.
 
-**Options:**
+**Flags:**
 * --hard : Hard delete all rows instead of revoking
 * --vacuum : Run VACUUM after hard delete (SQLite only)
 
