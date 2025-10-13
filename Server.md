@@ -88,3 +88,64 @@ This does NOT override the default, so make sure that you pass this in at each s
 Here, the directory specifically referenced is the `~/src/commands/server` directory and all of its contents. Below is a bulletted list of all the files within this directory and a brief overview of their contents.
 
 - **main.py**: This file is where we define all the subcommands for the API Server CRUD operations!
+
+---
+
+## Authentication and Database Commands
+
+### Login:
+**Flags:**
+* --u [TEXT] : REQUIRED, username
+* --p [TEXT] : REQUIRED, password
+* --ttl [INTEGER] : Optional, session ttl in seconds (default: 3600)
+* --base-url [TEXT] : Optional, Base URL of the Client API [env var: SVH_API_BASE] (default: http://127.0.0.1:5169)
+* --replace : Optional, Auto-logout the existing session if present and login with new credentials.
+```bash
+svh db login --u <username> --p <password>
+```
+### Logout:
+
+**Flag:**
+* --base-url [TEXT] : Optional, Base URL of the Client API [env var: SVH_API_BASE] (default: http://127.0.0.1:5169)
+
+```bash
+svh db logout
+```
+
+### Users:
+The users commands are admin-only utilities. These include creating a new user, seeding several new users, and inserting given values into a specific table.
+
+#### Create:
+This command creates ONE user.
+**Flags:**
+* --admin : If used, indicates that the new user should be an admin.
+* --base-url [TEXT] : URL of the Client API
+
+```bash
+svh server users create [--admin]
+```
+
+#### Seed:
+This command creates several admins or users.
+**Flags:**
+* --admins [INTEGER] : number of admins (default : 1)
+* --users [INTEGER] : number of users (default : 5)
+* --base-url [TEXT] : URL of Client API
+```bash
+svh server users seed --admins 4 --users 10   # would create 4 admin users and 10 non-admin users
+svh server users seed                         # would create one admin user and 5 non-admin users
+```
+
+#### Insert:
+This command allows for inserting custom data, or allowing for migration of existing data to a new database.
+**Flags:**
+* --values [TEXT] : REQUIRED; JSON object of column values
+* --base-url [TEXT] : URL of the Client API
+```bash
+svh server users insert <table_name> --values <JSON_object_text>
+```
+#### Inspect:
+This command provides local database inspections. The commands include tables, schema, show, and sql. These commands are formatted exactly as shown in the [Database](https://github.com/Sentinel-Hive/hive-server/wiki/Database#tables) documentation. Usage of these commands requires a logged-in admin user.
+```bash
+svh server inspect [tables, schema, show, sql]
+```
