@@ -20,4 +20,7 @@ Currently, you can either use the default configuration, or pass in your own! If
 ## Database
 The SentinelHive Database manages all persistent data for the Hive Server, including users, sessions, and event logs. It is powered by SQLAlchemy and supports both local SQLite files and external database engines defined in the configuration file. Similar to the server, you can use the built-in defaults or specify a custom database path or URL in your YAML configuration. If the configuration is missing or invalid, the database will automatically fall back to safe default settings.
 
+The current dataset being used is the CIC-IDS2017 dataset. This dataset was retrieved from the following source:
+Iman Sharafaldin, Arash Habibi Lashkari, and Ali A. Ghorbani, “Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization”, 4th International Conference on Information Systems Security and Privacy (ICISSP), Portugal, January 2018.
+
 **Visit `Database` for more technical documentation.**
