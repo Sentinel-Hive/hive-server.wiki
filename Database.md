@@ -22,7 +22,7 @@ The default schema is automatically created when the database service starts for
 |---|---|
 | users | Stores user credentials and permission levels |
 | auth_tokens| Tracks user login sessions and tokens |
-| events | Holds network event logs |
+| datasets | Holds the file path for .json datasets |
 
 ### Defaults
 * Admins and non-admin users may be automatically generated if no users exist on first boot.
