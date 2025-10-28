@@ -148,7 +148,7 @@ This command allows for inserting custom data, or allowing for migration of exis
 svh server users insert <table_name> --values <JSON_object_text>
 ```
 #### Inspect:
-This command provides local database inspections. The commands include tables, schema, show, and sql. These commands are formatted exactly as shown in the [Database](https://github.com/Sentinel-Hive/hive-server/wiki/Database#tables) documentation. Usage of these commands requires a logged-in admin user.
+This command provides local database inspections. The only command allowed here is show <table_name>. This command is formatted exactly as shown in the [Database](https://github.com/Sentinel-Hive/hive-server/wiki/Database#tables) documentation. Usage of these commands requires a logged-in admin user.
 ```bash
-svh server inspect [tables, schema, show, sql]
+svh server inspect [show]
 ```
