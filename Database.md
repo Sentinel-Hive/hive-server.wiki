@@ -37,6 +37,7 @@ All database commands and options can be viewed at any time with:
 ```bash
 svh db -h #(-h may be replaced with --help, --h, or -help)
 ```
+Database commands may ONLY be run by a logged in admin user. If no database exists, svh db create may be run without admin privileges. Otherwise, every command requires admin status.
 
 ### **Create:**
 
@@ -117,7 +118,7 @@ svh db clear-tokens [OPTIONS]
 ### **Developer Admin:**
 This is a temporary developer command to create or update the developer admin account.
 ```bash
-svh db dev-admin --user [TEXT, default:admin] --pass [TEXT, default:admin]
+svh db dev-admin --u [TEXT, default:admin] --p [TEXT, default:admin]
 ```
 
 ***
