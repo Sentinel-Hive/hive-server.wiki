@@ -160,6 +160,12 @@ Common flags:
 - Use `audience: "admins"` when sending sensitive/privileged events.
 
 ---
+## Shutdown Functionality
+
+1. **Heartbeat** The server now has a heartbeat, the clients will logout if they stop receiving this message
+2. **Graceful Exit** The server now messages all connected clients when it initiates shutdown forcing all clients to logout.
+3. **Idle Timer** The client logs out if idle for 5 minutes.
+4. **Token Management** The server forces clients to logout if Token TTL expires or token is revoked, Client request token refresh near token expiry.
 
 ## Quick Reference
 
